@@ -21,6 +21,8 @@ public class LRUCache {
 
     }
 
+    testing pushing on my new mac
+
 
     public void remove(int key){
         Node existing = Map.get(key);
