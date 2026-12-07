@@ -88,18 +88,8 @@ public class LRUCache {
         cache.put(6, 60);
         cache.put(7, 70);
         cache.put(8, 80);
-        cache.put(9, 90);
-        cache.put(10, 100);
-        cache.put(11, 110);
-        cache.put(12, 120);
-        cache.put(13, 130);
-        cache.put(14, 140);
-        cache.put(15, 150);
-        cache.put(16, 160);
-        cache.put(17, 170);
+        cache.put(4,41);
         cache.printALlNodes();
-
-
 
     }
 
